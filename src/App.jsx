@@ -1,0 +1,27 @@
+// Главный компонент приложения.
+import { BrowserRouter as Router } from "react-router-dom";
+import GlobalStyle from "./GlobalStyle";
+import AppRoutes from "./AppRoutes";
+
+export default function App() {
+  return (
+    <>
+      <GlobalStyle />
+      <Router>
+        <AppRoutes />
+      </Router>
+    </>
+  );
+}
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,241 @@
+{
+  "register": {
+    "title": "Регистрация",
+    "email": "Email",
+    "password": "Пароль",
+    "submit": "Зарегистрироваться",
+    "already": "Уже есть аккаунт?",
+    "login": "Войти",
+    "success": "Регистрация прошла успешно!",
+    "successMessage": "Добро пожаловать в CanvasJoy! Теперь вы можете начать рисование."
+  },
+  "login": {
+    "title": "Вход",
+    "email": "Email",
+    "password": "Пароль",
+    "submit": "Войти",
+    "no_account": "Нет аккаунта?",
+    "register": "Зарегистрироваться",
+    "forgot": "Забыли пароль?"
+  },
+  "reset": {
+    "title": "Сброс пароля",
+    "email": "Email",
+    "submit": "Сбросить пароль",
+    "back": "Вернуться к входу",
+    "success": "Электронное письмо для восстановления пароля отправлено!",
+    "sent_to": "Письмо отправлено на {{email}}",
+    "modal_title": "Восстановление пароля"
+  },
+  "password": {
+    "new_password_for": "Создайте новый пароль для {{email}}",
+    "new_password": "Новый пароль",
+    "changed": "Пароль изменён",
+    "changed_text": "Теперь вы можете войти с новым паролем",
+    "error": "Ошибка",
+    "invalid_code": "Неверная или устаревшая ссылка для сброса пароля.",
+    "expired_code": "Срок действия ссылки истёк. Запросите новую ссылку.",
+    "user_disabled": "Пользователь заблокирован.",
+    "user_not_found": "Пользователь не найден.",
+    "invalid_credential": "Недействительные данные для сброса пароля.",
+    "unknown_error": "Неизвестная ошибка.",
+    "weak_password": "Пароль слишком простой. Минимум 6 символов.",
+    "missing_password": "Введите новый пароль.",
+    "invalid_password": "Пароль должен быть не менее 6 символов.",
+    "save": "Сохранить пароль"
+  },
+  "validation": {
+    "required": "Заполните поле",
+    "email": "Введите корректный email",
+    "password_min": "Минимум 6 символов"
+  },
+  "show_password": "Показать пароль",
+  "hide_password": "Скрыть пароль",
+  "firebase_errors": {
+    "auth/email-already-in-use": "Этот email уже используется.",
+    "auth/invalid-email": "Некорректный email.",
+    "auth/user-not-found": "Пользователь не найден.",
+    "auth/wrong-password": "Неверный пароль.",
+    "auth/weak-password": "Пароль слишком простой. Минимум 6 символов.",
+    "auth/too-many-requests": "Слишком много попыток. Попробуйте позже.",
+    "auth/network-request-failed": "Ошибка сети. Проверьте подключение.",
+    "auth/missing-password": "Введите пароль.",
+    "auth/invalid-credential": "Недействительные данные.",
+    "auth/user-disabled": "Пользователь заблокирован.",
+    "default": "Произошла неизвестная ошибка. Попробуйте ещё раз."
+  },
+  "draw": "Рисовать",
+  "animation": "Анимация",
+  "gallery": "Галерея",
+  "logout": "Выйти",
+  "drawWithJoy": "Рисуй с удовольствием.",
+  "footerText": "Разработано в качестве финального проекта для Моя IT Школа",
+  "welcomeToCanvasJoy": "CanvasJoy",
+  "createNewFile": "Создать новый файл",
+  "newFile": "Новый файл",
+  "width": "Ширина",
+  "height": "Высота",
+  "pixels": "пикселей",
+  "cancel": "Отмена",
+  "create": "Создать",
+  "save": "Сохранить",
+  "addFrame": "Добавить кадр",
+  "selectBrush": "Выберите кисть",
+  "brushSettings": "Настройки кисти",
+  "eraserSettings": "Настройки ластика",
+  "spraySettings": "Настройки распылителя",
+  "brush": "Кисть",
+  "eraser": "Ластик",
+  "filter": "Сетка",
+  "opacity": "Непрозрачность",
+  "size": "Размер",
+  "color": "Цвет",
+  "close": "Закрыть",
+  "apply": "Применить",
+  "areYouSure": "Вы уверены?",
+  "unsavedChangesWarning": "У вас есть несохранённые изменения. Продолжить?",
+  "ok": "ОК",
+  "step": "Шаг сетки",
+  "showGrid": "Показать сетку",
+  "hideGrid": "Скрыть сетку",
+  "toolbox": "Панель инструментов",
+  "selectTool": "Выберите инструмент",
+  "settings": "Настройки",
+  "resetButton": "Сбросить",
+  "background": "Фон",
+  "shape": "Фигуры",
+  "shapeSettings": "Настройки фигур",
+  "selectShape": "Выберите фигуру",
+  "undo": "Отмена действия",
+  "no": "Нет",
+  "yes": "Да",
+  "gridSettings": "Настройки сетки",
+  "shapes": {
+    "rect": "Квадрат",
+    "circle": "Круг",
+    "triangle": "Треугольник"
+  },
+  "tooltips": {
+    "new": "Новый файл",
+    "clear": "Очистить холст",
+    "filter": "Сетка",
+    "brush": "Кисть",
+    "spray": "Спрей",
+    "shape": "Фигуры",
+    "eraser": "Ластик",
+    "undo": "Отмена действия"
+  },
+  "hideSidebar": "Скрыть панель",
+  "showSidebar": "Показать панель",
+  "canvas": {
+    "delete": "Удалить",
+    "edit": "Изменить",
+    "duplicate": "Дублировать",
+    "selectAll": "Выделить всё",
+    "undo": "Назад",
+    "save": "Сохранить",
+    "addFrame": "Добавить кадр",
+    "saving": "Сохранение...",
+    "copyError": "Ошибка копирования",
+    "playAnimation": "Воспроизвести анимацию",
+    "frame": "Кадр"
+  },
+  "galleryPage": {
+    "deleteModal": {
+      "title": "Удаление изображения",
+      "message": "Вы действительно хотите удалить это изображение? Это действие нельзя отменить.",
+      "confirmButton": "Удалить",
+      "cancelButton": "Отмена"
+    },
+    "deleteSuccess": "Удалено",
+    "deleteSuccessMessage": "Изображение успешно удалено из галереи!",
+    "deleteError": "Ошибка удаления",
+    "downloadError": "Ошибка скачивания",
+    "loading": "Загрузка изображений...",
+    "imageLoadError": "Ошибка загрузки",
+    "editButton": "Редактировать",
+    "downloadButton": "Скачать",
+    "deleteButton": "Удалить"
+  },
+  "animationPage": {
+    "editNotImplemented": "Функция редактирования анимации пока не реализована",
+    "downloadNotImplemented": "Функция скачивания анимации пока не реализована",
+    "loading": "Загрузка анимаций...",
+    "editButton": "Редактировать",
+    "downloadButton": "Скачать",
+    "deleteButton": "Удалить",
+    "loginRequired": "Необходимо войти в аккаунт",
+    "saveSuccess": "Анимация сохранена!",
+    "saveSuccessMessage": "Ваша анимация успешно сохранена! Вы можете посмотреть её в разделе \"Анимации\".",
+    "savingTitle": "Сохранение анимации",
+    "saving": "Сохраняю анимацию...",
+    "saveError": "Ошибка при сохранении анимации",
+    "saveButton": "Сохранить анимацию",
+    "noFramesError": "Нельзя сохранить пустую анимацию. Создайте хотя бы один кадр.",
+
+    "exportGif": "Скачать GIF",
+    "exporting": "Экспорт...",
+    "speed": "Скорость",
+    "loop": "Зациклить",
+    "loopLabel": "Зациклить (повторять)",
+    "loopTooltip": "Повторять анимацию бесконечно",
+    "addSound": "🎵 Добавить звук",
+    "downloadVideo": "Скачать видео",
+    "creatingVideo": "Создание видео...",
+    "milliseconds": "мс",
+    "frame": "Кадр",
+    "of": "из",
+    "deleteModal": {
+      "title": "Удалить анимацию",
+      "message": "Вы уверены, что хотите удалить эту анимацию? Это действие нельзя отменить.",
+      "confirmButton": "Удалить",
+      "cancelButton": "Отмена"
+    },
+    "deleteSuccess": "Удалено",
+    "deleteSuccessMessage": "Анимация успешно удалена!",
+    "deleteError": "Ошибка удаления"
+  },
+  "audio": {
+    "selectFileError": "Пожалуйста, выберите аудио файл",
+    "deleteButton": "Удалить"
+  },
+  "drawPage": {
+    "restoreModal": {
+      "title": "Восстановление работы",
+      "restoreButton": "Восстановить",
+      "cancelButton": "Отмена"
+    }
+  },
+  "auth": {
+    "authError": "Ошибка авторизации",
+    "loginRequired": "Необходимо войти в аккаунт для сохранения",
+    "imageSavedSuccess": "Изображение сохранено",
+    "imageSavedMessage": "Ваше изображение успешно сохранено в галерею! Посмотреть его можно в разделе \"Галерея\".",
+    "saveError": "Ошибка сохранения",
+    "frameAdded": "Кадр добавлен",
+    "closeMenu": "Закрыть меню",
+    "openMenu": "Открыть меню",
+    "closeModal": "Закрыть"
+  },
+  "notifications": {
+    "success": "Успешно!",
+    "error": "Ошибка",
+    "warning": "Внимание",
+    "info": "Информация",
+    "understood": "Понятно"
+  },
+  "titles": {
+    "gallery": "Галерея",
+    "animations": "Анимации"
+  },
+  "emptyStates": {
+    "noImages": "У вас пока нет сохраненных изображений.",
+    "noImagesSubtext": "Создайте рисунок и сохраните его, чтобы он появился здесь.",
+    "noAnimations": "У вас пока нет сохраненных анимаций.",
+    "noAnimationsSubtext": "Создайте анимацию и сохраните её, чтобы она появилась здесь.",
+    "restoreWorkMessage": "Найдена незавершенная работа. Хотите восстановить её?"
+  }
+}
+
+
+

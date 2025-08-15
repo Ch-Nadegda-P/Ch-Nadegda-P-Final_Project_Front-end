@@ -1,0 +1,245 @@
+{
+  "register": {
+    "title": "Register",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Sign up",
+    "already": "Already have an account?",
+    "login": "Login",
+    "success": "Registration successful!",
+    "successMessage": "Welcome to CanvasJoy! You can now start drawing."
+  },
+  "login": {
+    "title": "Login",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Login",
+    "no_account": "No account?",
+    "register": "Register",
+    "forgot": "Forgot password?"
+  },
+  "reset": {
+    "title": "Password reset",
+    "email": "Email",
+    "submit": "Reset password",
+    "back": "Back to login",
+    "success": "The email for password recovery has been sent!",
+    "sent_to": "Email sent to {{email}}",
+    "modal_title": "Password recovery"
+  },
+  "password": {
+    "new_password_for": "Create a new password for {{email}}",
+    "new_password": "New password",
+    "changed": "Password changed",
+    "changed_text": "You can now sign in with your new password",
+    "error": "Error",
+    "invalid_code": "Invalid or expired password reset link.",
+    "expired_code": "The reset link has expired. Please request a new one.",
+    "user_disabled": "User account is disabled.",
+    "user_not_found": "User not found.",
+    "invalid_credential": "Invalid password reset credentials.",
+    "unknown_error": "Unknown error.",
+    "weak_password": "Password is too weak. Minimum 6 characters.",
+    "missing_password": "Please enter a new password.",
+    "invalid_password": "Password must be at least 6 characters.",
+    "save": "Save password"
+  },
+  "validation": {
+    "required": "Please fill in the field",
+    "email": "Enter a valid email",
+    "password_min": "Minimum 6 characters"
+  },
+  "show_password": "Show password",
+  "hide_password": "Hide password",
+  "firebase_errors": {
+    "auth/email-already-in-use": "This email is already in use.",
+    "auth/invalid-email": "Invalid email address.",
+    "auth/user-not-found": "User not found.",
+    "auth/wrong-password": "Incorrect password.",
+    "auth/weak-password": "Password is too weak. Minimum 6 characters.",
+    "auth/too-many-requests": "Too many requests. Please try again later.",
+    "auth/network-request-failed": "Network error. Please check your connection.",
+    "auth/missing-password": "Please enter a password.",
+    "auth/invalid-credential": "Invalid credentials.",
+    "auth/user-disabled": "User account is disabled.",
+    "default": "An unknown error occurred. Please try again."
+  },
+  "draw": "Draw",
+  "animation": "Animation",
+  "gallery": "Gallery",
+  "logout": "Logout",
+  "drawWithJoy": "Draw with joy.",
+  "footerText": "Developed as a final project for My IT School",
+  "welcomeToCanvasJoy": "CanvasJoy",
+  "createNewFile": "Create new file",
+  "newFile": "New file",
+  "width": "Width",
+  "height": "Height",
+  "pixels": "pixels",
+  "cancel": "Cancel",
+  "create": "Create",
+  "save": "Save",
+  "addFrame": "Add frame",
+  "selectBrush": "Select brush",
+  "brush": "Brush",
+  "eraser": "Eraser",
+  "filter": "Grid",
+  "brushSettings": "Brush settings",
+  "eraserSettings": "Eraser settings",
+  "spraySettings": "Spray settings",
+  "opacity": "Opacity",
+  "size": "Size",
+  "color": "Color",
+  "close": "Close",
+  "apply": "Apply",
+  "areYouSure": "Are you sure?",
+  "unsavedChangesWarning": "You have unsaved changes. Continue?",
+  "ok": "OK",
+  "step": "Grid step",
+  "showGrid": "Show grid",
+  "hideGrid": "Hide grid",
+  "toolbox": "Toolbox",
+  "selectTool": "Select tool",
+  "settings": "Settings",
+  "resetButton": "Reset",
+  "background": "Background",
+  "shape": "Shapes",
+  "shapeSettings": "Shape settings",
+  "selectShape": "Select shape",
+  "undo": "Undo",
+  "no": "No",
+  "yes": "Yes",
+  "gridSettings": "Grid settings",
+  "shapes": {
+    "rect": "Square",
+    "circle": "Circle",
+    "triangle": "Triangle"
+  },
+  "tooltips": {
+    "new": "New file",
+    "clear": "Clear canvas",
+    "filter": "Grid",
+    "brush": "Brush",
+    "spray": "Spray",
+    "shape": "Shapes",
+    "eraser": "Eraser",
+    "undo": "Undo"
+  },
+  "hideSidebar": "Hide sidebar",
+  "showSidebar": "Show sidebar",
+  "canvas": {
+    "delete": "Delete",
+    "edit": "Edit",
+    "duplicate": "Duplicate",
+    "selectAll": "Select all",
+    "undo": "Back",
+    "save": "Save",
+    "addFrame": "Add frame",
+    "saving": "Saving...",
+    "copyError": "Copy error",
+    "playAnimation": "Play animation",
+    "frame": "Frame"
+  },
+  "galleryPage": {
+    "deleteModal": {
+      "title": "Delete image",
+      "message": "Are you sure you want to delete this image? This action cannot be undone.",
+      "confirmButton": "Delete",
+      "cancelButton": "Cancel"
+    },
+    "deleteSuccess": "Deleted",
+    "deleteSuccessMessage": "Image successfully deleted from gallery!",
+    "deleteError": "Delete error",
+    "downloadError": "Download error",
+    "loading": "Loading images...",
+    "imageLoadError": "Loading error",
+    "editButton": "Edit",
+    "downloadButton": "Download",
+    "deleteButton": "Delete"
+  },
+  "animationPage": {
+    "editNotImplemented": "Animation editing feature is not yet implemented",
+    "downloadNotImplemented": "Animation download feature is not yet implemented", 
+    "loading": "Loading animations...",
+    "editButton": "Edit",
+    "downloadButton": "Download",
+    "deleteButton": "Delete",
+    "loginRequired": "You need to log in to your account",
+    "saveSuccess": "Animation saved!",
+    "saveSuccessMessage": "Your animation has been successfully saved! You can view it in the \"Animations\" section.",
+    "savingTitle": "Saving animation",
+    "saving": "Saving animation...",
+    "saveError": "Error saving animation",
+    "saveButton": "Save animation",
+    "noFramesError": "Cannot save empty animation. Create at least one frame.",
+
+    "exportGif": "Download GIF",
+    "exporting": "Exporting...",
+    "speed": "Speed",
+    "loop": "Loop",
+    "loopLabel": "Loop (repeat)",
+    "loopTooltip": "Repeat animation infinitely",
+    "addSound": "🎵 Add sound",
+    "downloadVideo": "Download video",
+    "creatingVideo": "Creating video...",
+    "milliseconds": "ms",
+    "frame": "Frame",
+    "of": "of",
+    "deleteModal": {
+      "title": "Delete animation",
+      "message": "Are you sure you want to delete this animation? This action cannot be undone.",
+      "confirmButton": "Delete",
+      "cancelButton": "Cancel"
+    },
+    "deleteSuccess": "Deleted",
+    "deleteSuccessMessage": "Animation successfully deleted!",
+    "deleteError": "Delete error"
+  },
+  "audio": {
+    "selectFileError": "Please select an audio file",
+    "deleteButton": "Delete"
+  },
+  "drawPage": {
+    "restoreModal": {
+      "title": "Restore work",
+      "restoreButton": "Restore",
+      "cancelButton": "Cancel"
+    }
+  },
+  "auth": {
+    "authError": "Authorization error",
+    "loginRequired": "You need to log in to save",
+    "imageSavedSuccess": "Image saved",
+    "imageSavedMessage": "Your image has been successfully saved to the gallery! You can view it in the \"Gallery\" section.",
+    "saveError": "Save error",
+    "frameAdded": "Frame added",
+    "closeMenu": "Close menu",
+    "openMenu": "Open menu",
+    "closeModal": "Close"
+  },
+  "notifications": {
+    "success": "Success!",
+    "error": "Error",
+    "warning": "Warning",
+    "info": "Information",
+    "understood": "Understood"
+  },
+  "titles": {
+    "gallery": "Gallery",
+    "animations": "Animations"
+  },
+  "emptyStates": {
+    "noImages": "You don't have any saved images yet.",
+    "noImagesSubtext": "Create a drawing and save it to see it here.",
+    "noAnimations": "You don't have any saved animations yet.",
+    "noAnimationsSubtext": "Create an animation and save it to see it here.",
+    "restoreWorkMessage": "Unfinished work found. Do you want to restore it?"
+  }
+}
+
+
+
+
+
+
+
